@@ -1,3 +1,3 @@
 ```
-CREATE TABLE "results"(pairId integer, user text, judge text, insert_date, update_date);
+CREATE TABLE "results"(id INTEGER PRIMARY KEY AUTOINCREMENT, pairId integer, user text, judge text, insert_date text, update_date text);
 ```
